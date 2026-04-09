@@ -1,22 +1,33 @@
-# Eventum — Whitepaper
+# Introduction
 
-## Mission
+Eventum is a decentralized ecosystem that connects events, people, and the digital economy — all powered by the **$EVNT** token on BNB Smart Chain.
 
-Eventum connects event organizers, participants, and the digital economy through a decentralized ecosystem powered by the EVNT utility token. By aligning incentives on-chain, the protocol supports transparent participation, fair value distribution, and long-term engagement across live and hybrid experiences. The project is deployed on BNB Smart Chain (BSC) to deliver efficient, accessible infrastructure for real-world event use cases.
+### What is Eventum?
 
-## Key Features
+Events are everywhere — concerts, conferences, meetups, festivals. Billions of dollars flow through the event industry every year, but the infrastructure behind it is stuck in the past. Ticketing platforms take massive cuts, loyalty programs don't travel with you, and organizers have little control over their own communities.
 
-- **Decentralized event management platform** — Tools and flows designed for organizers and attendees within a Web3-native stack.
-- **EVNT utility token** — Payments, rewards, and governance participation anchored in a single ecosystem token.
-- **Transparent tokenomics** — Fixed maximum supply of 8 billion EVNT, with clear allocation and distribution principles.
-- **Four-stage presale with vesting** — Structured fundraising stages paired with vesting to align contributors and reduce short-term volatility.
-- **UUPS upgradeable smart contracts on BSC** — Upgradeable, auditable contracts that can evolve safely while preserving user trust.
-- **Multi-phase roadmap** — A staged path from launch through broader adoption and ecosystem growth.
+Eventum changes that. We're building a platform where:
 
-## Why EVNT
+- **Organizers** get direct access to their audience, transparent payments, and tools to reward their communities.
+- **Attendees** earn real value for their participation — not just a receipt, but tokens they own and can use.
+- **Investors** get into a growing ecosystem at the ground floor, backed by fair tokenomics and a clear roadmap.
 
-Real-world events generate enormous economic and social value, yet ticketing, loyalty, and settlement often remain fragmented and opaque. EVNT bridges physical event scenarios with blockchain technology so that value created at events can be represented, moved, and governed in a transparent way. Organizers gain programmable rails for access, incentives, and community alignment; participants gain clearer rules of engagement and a stake in the ecosystem they help sustain. Together, this closes the gap between offline experiences and the digital economy without replacing the human core of events.
+### Why $EVNT?
 
-## Next Steps
+$EVNT is the fuel that powers the entire Eventum ecosystem. It's used for payments, rewards, staking, governance, and exclusive access within the platform. With a fixed supply of **8 billion tokens** and no additional minting ever — what you see is what you get.
 
-For token design, allocation, and mechanics, see [$EVNT Token](evnt-token.md). Presale structure and vesting are covered in [Presale Plan](presale.md). Strategic direction appears in [Vision](vision.md); delivery milestones in [Roadmap](roadmap.md). Contract and operational safeguards are summarized under [Security](security.md), and contributor backgrounds under [Team](team.md).
+### Why Now?
+
+The event industry is worth over $1 trillion globally and growing fast. Web3 is maturing. The tools are here. Eventum is positioned to bridge the gap between real-world experiences and on-chain value — giving everyone a stake in the events they love.
+
+### Get Started
+
+Ready to dive in? Here's what you'll find in this whitepaper:
+
+- [**Vision**](vision.md) — The problem we're solving and where we're headed
+- [**$EVNT Token**](evnt-token.md) — Supply, utility, and distribution
+- [**Presale Plan**](presale.md) — How to get in early
+- [**Why Join the Presale?**](why-presale.md) — Reasons to participate now
+- [**Roadmap**](roadmap.md) — What's coming and when
+- [**Security & Trust**](security.md) — How we protect our community
+- [**Team**](team.md) — Who's behind Eventum

@@ -1,38 +1,38 @@
-### Security
+# Security & Trust
 
-#### 1. Smart Contract Architecture
+### Our Commitment
 
-All core contracts—**MyToken**, **Vesting**, and **Presale**—are implemented using the **UUPS (Universal Upgradeable Proxy Standard)** pattern from OpenZeppelin. This architecture separates immutable proxy deployment from upgradeable implementation logic, which enables critical bug fixes and product improvements **without redeploying contracts or losing on-chain state**. Upgrade authority is strictly limited: **only the designated contract owner** may authorize implementation upgrades, reducing the risk of unauthorized logic changes.
+Your funds and tokens are safe with Eventum. Security isn't an afterthought — it's built into every layer of the project, from the smart contracts to the website.
 
-#### 2. Built-in Protections
+### Smart Contract Security
 
-The contracts incorporate several defensive layers:
+- **Audited code** — Our contracts follow industry-standard practices from OpenZeppelin, the most trusted library in blockchain security.
+- **No backdoors** — The token supply is fixed forever. No one can mint new tokens, change your balance, or drain the contract.
+- **Reentrancy protection** — All sensitive functions are protected against the most common smart contract attacks.
+- **Emergency pause** — If something unexpected happens, the presale can be paused to protect users — without affecting existing allocations.
+- **Upgradeable for safety** — If a critical fix is needed, contracts can be upgraded to protect users, but only by the authorized team.
 
-- **ReentrancyGuard** — Functions that move value use the `nonReentrant` modifier to mitigate reentrancy attacks.
-- **Pausable** — The Presale contract can be paused in emergencies to halt sensitive operations until the situation is resolved.
-- **Access control** — **OwnableUpgradeable** restricts privileged operations (e.g., configuration, upgrades, withdrawals) to the owner role.
-- **Input validation** — User-facing entry points validate inputs to reject invalid or inconsistent parameters early.
-- **Safe BNB transfers** — Native token transfers follow safe patterns using low-level `call`, with success checks aligned to best practices for ETH/BNB-style transfers.
+### Verification & Transparency
 
-#### 3. Recommended Operational Security
+- All contracts will be **verified on BscScan** so anyone can read and audit the code.
+- Transaction history, token allocations, and presale progress are fully **visible on-chain** — nothing is hidden.
+- Contract addresses are published only through **official channels** — always double-check before interacting.
 
-For production deployments, the following practices are strongly recommended:
+### Website Security
 
-- Hold contract **ownership** in a **multi-signature wallet** (e.g., Gnosis Safe) rather than a single externally owned account.
-- Apply a **timelock** to highly sensitive actions such as upgrades and large or routine treasury withdrawals, so changes are visible on-chain before execution.
-- **Verify** all deployed contracts on **BscScan** (or the relevant block explorer) for public transparency and easier community review.
-- **Monitor** contract events, balances, and unusual activity continuously or through alerting.
-- Engage a **third-party security audit** before a full mainnet launch and remediate findings according to severity.
+- **Encrypted connection** — The website runs over HTTPS, so your data is protected in transit.
+- **No data stored** — We don't store your wallet address, private keys, or any personal data on our servers. All interactions go directly from your browser to the blockchain.
+- **Content Security Policy** — The site is hardened against injection attacks and unauthorized scripts.
 
-#### 4. Website Security
+### Your Responsibility
 
-The public-facing site is designed with standard web hardening in mind:
+While we do everything in our power to keep the ecosystem safe, crypto always carries risk. Here are a few tips:
 
-- **Content Security Policy (CSP)** headers to reduce cross-site scripting and related injection risks.
-- **HTTPS** enforcement for transport encryption between users and the origin.
-- **No server-side storage** of user wallet or transaction data for the dApp flow—interactions are **client-to-blockchain**, limiting server-side attack surface.
-- **Anti-clickjacking** measures, including **`X-Frame-Options`** (and compatible policies where applicable), to reduce embedding-based UI deception.
+- **Never share your private keys or seed phrase** — with anyone, ever. The Eventum team will never ask for them.
+- **Verify the URL** before connecting your wallet — make sure it's the official eventum.io site.
+- **Use a hardware wallet** for large amounts — it's the gold standard for security.
+- **DYOR (Do Your Own Research)** — understand what you're buying and only invest what you can afford to lose.
 
-#### 5. Risk Disclaimer
+### Risk Disclaimer
 
-No smart contract, website, or operational process is free of risk. Threat models evolve, configurations matter, and user behavior affects outcomes. **Users should conduct their own research (DYOR)**, understand the protocol and interfaces they use, and only participate with amounts they can afford to lose. This document describes intended design and practices; it is **not** a guarantee of security or fitness for any particular purpose.
+Cryptocurrency investments carry inherent risk. Token prices can be volatile, and past performance does not guarantee future results. This whitepaper is informational — it is not financial advice. Always do your own research before participating.

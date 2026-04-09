@@ -1,24 +1,33 @@
-### Team
+# Team
 
-Eventum is built by a **small, dedicated team** of blockchain developers, designers, and strategists. Collectively, the group brings experience across **DeFi**, **Web3**, and **event-management technology**, with a focus on shipping reliable products and sustainable community engagement rather than short-term hype.
+### Who We Are
 
-#### Core composition and roles
+Eventum is built by a team of blockchain veterans, creative minds, and event industry enthusiasts. We came together with a shared belief: the event industry is ripe for disruption, and Web3 is the key.
 
-Responsibilities are divided along clear lines, typical of early-stage crypto projects:
+We're not a faceless corporate entity. We're builders who've been in the crypto trenches — shipping products, growing communities, and navigating the wild ups and downs of the blockchain world. We've seen what works and what doesn't, and we're building Eventum with those lessons in mind.
 
-- **Smart contract development** — Solidity engineers with a DeFi background, responsible for token, presale, and vesting logic, upgrade patterns, and on-chain safety.
-- **Frontend and UX** — Web3 frontend specialists focused on wallet connectivity, clear transaction flows, and a seamless user experience across devices.
-- **Marketing and growth** — Contributors experienced in **crypto community building**, narrative, and **partnership development** to support adoption and ecosystem relationships.
-- **Strategy and operations** — Coordination across workstreams, **tokenomics design**, timelines, and **compliance awareness** so decisions remain practical and aligned with project goals.
+### What Drives Us
 
-#### Commitment and alignment
+- **Transparency over hype** — We'd rather show progress than make promises. Every milestone, every update, every decision is shared with the community.
+- **Community first** — This project belongs to its holders and users, not just the team. That's why the team allocation is only 2%, fully vested.
+- **Long-term thinking** — We're not here for a quick flip. Eventum is designed to grow, evolve, and become self-sustaining over time.
+- **Real utility** — We're building something people actually use, not just another token to trade. The event platform is the product; $EVNT is the fuel.
 
-A **2% token allocation** for the core team is subject to **vesting with linear unlock**, so team incentives remain tied to long-term delivery and community trust rather than immediate liquidity.
+### Skin in the Game
 
-#### Advisors
+The team holds just **2% of the total supply**, and it's fully vested — meaning we can't sell until the project has proven itself over time. Our incentives are aligned with yours: the better Eventum does, the better we all do.
 
-**Strategic advisors** hold a **6% allocation** and provide guidance on topics such as **exchange listings**, **regulatory navigation**, and **ecosystem growth**. Their role is advisory; day-to-day execution remains with the core team.
+### Advisors
 
-#### Contact
+Our advisors hold **6% of the total supply** (also vested) and provide strategic guidance on exchange listings, partnerships, regulatory navigation, and ecosystem growth. They're experienced operators who've helped launch and scale multiple blockchain projects.
 
-The team can be reached through **official channels** only—including the **project website**, **Telegram**, and **X (Twitter)**. Please use those channels for partnerships, media, and support; avoid trusting unsolicited messages or unofficial accounts claiming to represent the project.
+### Connect With Us
+
+The only official channels for Eventum are:
+
+- **Website:** [eventum.io](https://eventum.io)
+- **Telegram:** Official community group
+- **X (Twitter):** Official account
+- **Discord:** Official server
+
+Never trust unsolicited messages from anyone claiming to represent Eventum. We will never DM you first or ask for your private keys.

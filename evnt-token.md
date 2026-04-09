@@ -1,33 +1,44 @@
-## $EVNT Token
+# $EVNT Token
 
 ### Overview
 
-**$EVNT** is an **ERC-20** token deployed on **BNB Smart Chain (BSC)**. **Maximum supply: 8,000,000,000 EVNT.** The token is **non-inflationary**: supply is fixed at deployment, with **no additional minting** after launch. The implementation uses a **UUPS upgradeable proxy** pattern to allow controlled contract upgrades while keeping a stable token address and preserving holder balances according to upgrade governance.
+**$EVNT** is the native utility token of the Eventum ecosystem, deployed on **BNB Smart Chain (BSC)**.
 
-### Token Utility
+- **Total Supply:** 8,000,000,000 EVNT
+- **Blockchain:** BNB Smart Chain (BEP-20)
+- **Inflation:** None — supply is permanently fixed, no additional tokens can ever be created
 
-- **Event payments and ticketing** — Primary medium for on-platform purchases, settlements, and ticket-related flows tied to Eventum events.
-- **Platform rewards and staking incentives** — Used to reward participation, liquidity, and long-term engagement as defined by program rules.
-- **Governance participation (future DAO)** — Token-weighted voting and proposals to steer protocol upgrades, parameters, and treasury allocation.
-- **Developer grants and ecosystem funding** — Allocation for builders, integrations, and partnerships that expand the Eventum stack.
-- **Exclusive access and bonus programs** — Gated benefits, tiers, or campaigns where EVNT unlocks enhanced utility or preferential terms.
+### What Can You Do With $EVNT?
 
-### Distribution
+- **Pay for events** — Use $EVNT as the primary currency across the Eventum platform for tickets, services, and experiences.
+- **Earn rewards** — Get $EVNT for participating in events, engaging with the community, and contributing to the ecosystem.
+- **Stake for passive income** — Lock your tokens and earn staking rewards over time.
+- **Access exclusive perks** — Holders get early access to events, VIP tiers, bonus airdrops, and special campaigns.
+- **Vote on the future** — As governance evolves into a DAO, $EVNT holders will shape platform decisions, treasury allocation, and protocol upgrades.
 
-| Category | Allocation | Percentage |
-|----------|------------|------------|
-| Ecosystem & Rewards | 1,920,000,000 EVNT | 24% |
-| Liquidity (DEX/CEX) | 1,600,000,000 EVNT | 20% |
-| Presale | 1,520,000,000 EVNT | 19% |
-| Marketing & Partnerships | 1,360,000,000 EVNT | 17% |
-| Reserve | 960,000,000 EVNT | 12% |
-| Advisors | 480,000,000 EVNT | 6% |
-| Team (vesting) | 160,000,000 EVNT | 2% |
+### Tokenomics
 
-### Vesting
+| Category | Tokens | Share |
+|---|---|---|
+| Ecosystem & Rewards | 1,920,000,000 | 24% |
+| Liquidity (DEX/CEX) | 1,600,000,000 | 20% |
+| Presale | 1,520,000,000 | 19% |
+| Marketing & Partnerships | 1,360,000,000 | 17% |
+| Reserve | 960,000,000 | 12% |
+| Advisors | 480,000,000 | 6% |
+| Team | 160,000,000 | 2% |
+| **Total** | **8,000,000,000** | **100%** |
 
-**Team** allocations are subject to a **vesting schedule** designed to align incentives with long-term delivery. The schedule includes a **Token Generation Event (TGE) unlock** portion, a **cliff period** during which no further tokens vest, followed by **linear release** of the remainder over the vesting term. Exact percentages, cliff length, and vesting duration will be disclosed in deployment and investor documentation. **Advisor** and other strategic allocations may follow separate schedules as published at or before launch.
+### Fair Distribution
+
+- **24% Ecosystem & Rewards** — The biggest slice goes back to the community through staking rewards, airdrops, and engagement programs.
+- **20% Liquidity** — Ensures deep trading pools on decentralized and centralized exchanges from day one.
+- **19% Presale** — Available to early supporters at discounted prices across four stages.
+- **17% Marketing** — Fuels growth, partnerships, influencer campaigns, and global expansion.
+- **12% Reserve** — Safety net for unexpected opportunities, market-making, and long-term stability.
+- **6% Advisors** — Allocated to strategic advisors helping with listings, partnerships, and growth. Subject to vesting.
+- **2% Team** — The team takes the smallest cut, fully vested — proving long-term commitment over quick profits.
 
 ### Contract Addresses
 
-**Mainnet contract addresses** will be **published after deployment** and **BscScan verification**, together with links to the verified source and proxy implementation (where applicable). Until then, treat any address not officially announced by the Eventum team as unverified.
+Official mainnet contract addresses will be published after deployment and verification on BscScan. Until then, only trust addresses announced through our official website and social channels.
